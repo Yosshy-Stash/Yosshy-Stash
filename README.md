@@ -27,4 +27,4 @@ Please include **"Work Inquiry"** in the subject line and a brief description of
 
 ---
 
-© 2026-<!-- YEAR:START -->2026<!-- YEAR:END --> Yosshy. All rights reserved.
+© 2026-<!-- YEAR:START -->2027<!-- YEAR:END --> Yosshy. All rights reserved.
